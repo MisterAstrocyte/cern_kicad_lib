@@ -10,7 +10,7 @@ e5328f79b9b181f7be72ef91f7912942  SchLib/Fasteners & Fixings.kicad_sym
 3da8bf6e7ed4ed85983b91fb99fee1b2  SchLib/Fuses.kicad_sym
 f9490e8865a8356b05593bae8f6790ef  SchLib/Graphical Shematic Symbol.kicad_sym
 fe745fdf2322744c7f612dcb91dd1d0e  SchLib/Heat-Sinks.kicad_sym
-4a756b518c4117624d0f8a78c40690f9  SchLib/Inductors & Transformers.kicad_sym
+8979125d22cc66e872b8b0da5d01b850  SchLib/Inductors & Transformers.kicad_sym
 32d9b646188ae1fb288f0a8fbfc59f5f  SchLib/LEDs & Displays.kicad_sym
 a4e729f43655d8e760fb0d9c32dd7df1  SchLib/Logic.kicad_sym
 d5479729383a346dda11cc76f658ff63  SchLib/Metal Screening Box.kicad_sym
@@ -20,7 +20,7 @@ d8f35d552105025ed0cc46e39b00d97d  SchLib/PCB Modules.kicad_sym
 2283eaeb1b5ce69dcd5d4c6e678945f4  SchLib/Pads.kicad_sym
 d94825633202621b0edb2e14b8727612  SchLib/Power Supplies.kicad_sym
 dd75be289cb2429074780d3edb88e34a  SchLib/Regulators.kicad_sym
-3f31376c8edf54b6513b52e9168330dd  SchLib/Relays.kicad_sym
+959c39fbaeec7fd5247abd7443c2efc1  SchLib/Relays.kicad_sym
 57f820af6cb118a94f13c066097097ce  SchLib/Resistors.kicad_sym
 92e20459a97184d2a535c6ce2900bfee  SchLib/Sensors.kicad_sym
 2ff154d04b83dcd3b207d82d0561bfcf  SchLib/Sockets.kicad_sym
@@ -1474,6 +1474,8 @@ ee72150434ca016e5b48024f1132a272  PcbLib/Fasteners & Fixings.pretty/PEM_KFS2-M3.
 b5bebcb098a3ab3955386f18f23cbbd2  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M2-2ET_a.kicad_mod
 bb299d8fd40a08d0c15c7034284bc6e2  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M3-2ET.kicad_mod
 efc37b3207d8b80077d3f230b5d028c9  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M3-2ET_a.kicad_mod
+a96e4b3e6b528a51e52c57add2d0db3b  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M3-6ET.kicad_mod
+959edddea7ae34c720b2adcf7c8325bf  PcbLib/Fasteners & Fixings.pretty/PEM_SMTSOB-M3-6ET_a.kicad_mod
 48b17c7678990e57e7aace4856b4a154  PcbLib/Fasteners & Fixings.pretty/RICHCO_AL3.kicad_mod
 b0519e3ba1e48ff6a05ec300d508e93d  PcbLib/Fasteners & Fixings.pretty/RICHCO_VMCG-50-MPBK-K.kicad_mod
 0beb458ab4532dbe77d90da95b10dd50  PcbLib/Fasteners & Fixings.pretty/RICHCO_VMCGN65-M3-L-K.kicad_mod
@@ -7004,19 +7006,21 @@ cde4828839ffc9005604710e621495b8  PcbLib/Relays.pretty/RELS_TYCO_27E046.kicad_mo
 476c2cdd78b6b404902679cb9af55c9c  PcbLib/Relays.pretty/RELS_TYCO_27E129.kicad_mod
 8f6f19429bd060ec25ba92cc0ba9e06a  PcbLib/Relays.pretty/RELS_TYCO_SCHRACK_RP78602.kicad_mod
 709a3c0b16b7dcd0e2dcdfb8c0087cde  PcbLib/Relays.pretty/RELS_TYCO_SCHRACK_RP78602_a.kicad_mod
-a1e828beb22540d8249423c8b6d9436c  PcbLib/Relays.pretty/REL_ABB_B7-30-10-P-80.kicad_mod
+322683aba8a2b4bd42254906aa42c466  PcbLib/Relays.pretty/REL_ABB_B7-30-10-P-80.kicad_mod
 224d0eae22d9ec002bc0f82e9f0f9077  PcbLib/Relays.pretty/REL_ABB_BC6-30-10-P.kicad_mod
 0df34ab258b0c8869c26bb3232a4592a  PcbLib/Relays.pretty/REL_BRIGHT_TOWARD_SIW-1A.kicad_mod
 ac76408b90e2963ca5cd70ed996076e2  PcbLib/Relays.pretty/REL_CELDUC_D31A.1.0.kicad_mod
 ea7c59a7ba247e467b0d6e3eb5733f3a  PcbLib/Relays.pretty/REL_COTO_2341.kicad_mod
 b9143696969e5a9a04126c25a0f66dae  PcbLib/Relays.pretty/REL_COTO_2377-05-020.kicad_mod
 0d987b662a256ffe3f742d16884e9b93  PcbLib/Relays.pretty/REL_COTO_9092.kicad_mod
+1f8a06a2a0ae347bdf5ff801d1be1ad2  PcbLib/Relays.pretty/REL_COTO_9105-05-00.kicad_mod
 fe334d23b80fe4aa6fde60e7fb0307d8  PcbLib/Relays.pretty/REL_COTO_9117.kicad_mod
 79ec9c938fc67379caf5ceb921ef976c  PcbLib/Relays.pretty/REL_COTO_9270-05-00.kicad_mod
 ef05d966e8978872c6d8abbe69ecb7fe  PcbLib/Relays.pretty/REL_COTO_9800.kicad_mod
 2037c9414a96c20a5578cf490c4f904b  PcbLib/Relays.pretty/REL_COTO_9814-05-00.kicad_mod
 5a13771d9bb57d62a340529a455dcb3f  PcbLib/Relays.pretty/REL_COTO_9852-05-00.kicad_mod
 867b87ac9447021f6eac496cbe8e5370  PcbLib/Relays.pretty/REL_COTO_9901-05-20.kicad_mod
+fb5b022d97259850e59f0e22e85a7c87  PcbLib/Relays.pretty/REL_COTO_9913.kicad_mod
 8ce68fc7bd8df3dbacd686bd4ceba202  PcbLib/Relays.pretty/REL_CYNERGY3_D-STANDARD-NC.kicad_mod
 3beda2f5a667dbe46aa37118a6927b78  PcbLib/Relays.pretty/REL_CYNERGY3_D-STANDARD.kicad_mod
 b0bb27606d57e653ed2e7101bb51fc8a  PcbLib/Relays.pretty/REL_ELESTA_RELEYS_SGR282ZK.kicad_mod
@@ -7160,10 +7164,10 @@ db59c11852711d1b44c3c5c28c0d9b5a  PcbLib/Relays.pretty/REL_TYCO-AXICOM_FP2.kicad
 019af8e204cbf9cedde97f72b7962060  PcbLib/Relays.pretty/REL_TYCO-AXICOM_HF6-5X.kicad_mod
 62f372fed09677dea03af7df38484b04  PcbLib/Relays.pretty/REL_TYCO-AXICOM_MT2.kicad_mod
 d54261f4f5b863fb3df9cc6ea1b4e0bc  PcbLib/Relays.pretty/REL_TYCO-AXICOM_V23026A1.kicad_mod
-8e7981989a029af2239d9a97b39e28a6  PcbLib/Relays.pretty/REL_TYCO-SCHRACK_SNR.kicad_mod
 b073b373ea6b6b33b2571959ab9a51af  PcbLib/Relays.pretty/REL_TYCO-AXICOM_V23079-A1xxx-B301.kicad_mod
 b9bf68feed1e1997fd34c24dba45a69a  PcbLib/Relays.pretty/REL_TYCO-AXICOM_V23079-G1xxx-B301.kicad_mod
 3363c9ec9f830962150387bd3b85af2a  PcbLib/Relays.pretty/REL_TYCO-SCHRACK_MSR_FORM-C.kicad_mod
+8e7981989a029af2239d9a97b39e28a6  PcbLib/Relays.pretty/REL_TYCO-SCHRACK_SNR.kicad_mod
 0487b2f1f92f8796e5f99a97905aaa77  PcbLib/Relays.pretty/REL_TYCO_FCB-205-BZ1.kicad_mod
 8470d01bbd5233064294ad8826252590  PcbLib/Relays.pretty/REL_TYCO_IMBXXTX.kicad_mod
 3771cafc5d4b75b63bb127292aedf9e3  PcbLib/Relays.pretty/REL_TYCO_IMEXXXGX.kicad_mod
@@ -9187,6 +9191,7 @@ a7a021e4fe00219c0097764baed5f2f6  PcbLib/Transformers.pretty/XFMR_MYRRA_45026.ki
 3159fee8aeeead108460bcc6250c6238  PcbLib/Transformers.pretty/XFMR_MYRRA_45027.kicad_mod
 fad34eec140cd194b753c8bfb58b4fdf  PcbLib/Transformers.pretty/XFMR_PULSE_H1260NL.kicad_mod
 28cbe3c18fa3e30c331db9d79d6367d5  PcbLib/Transformers.pretty/XFMR_PULSE_H5007NL.kicad_mod
+cfdaef250d66236d3767cbf5d9da1766  PcbLib/Transformers.pretty/XFMR_PULSE_HM2108NL.kicad_mod
 7e6cd1b192f66b8c644325781d9853f6  PcbLib/Transformers.pretty/XFMR_PULSE_HX5020FNL.kicad_mod
 a75b3f69568b24512709aeefceb9981a  PcbLib/Transformers.pretty/XFMR_PULSE_PA1005.kicad_mod
 5d18717449b92bfab4863e2944a4225f  PcbLib/Transformers.pretty/XFMR_PULSE_PE-51688.kicad_mod
@@ -9273,7 +9278,7 @@ ffc6e96fd926131735d81fb4db9ff53a  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_194217
 2a3ce7bc6ff33dcf21735841deb4f4c1  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_1942940000.kicad_mod
 ae0b3ec46821ae202bd1cc47dea439e8  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472090000.kicad_mod
 9c9edda1c24da99f8da50e54df4c87af  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472100000.kicad_mod
-460752c88b8cdebd907375e683b839d2  CERN.sqlite
+897194a4036b62c94aa3df29030aa7e5  CERN.sqlite
 157cdc014a743f8754ceae70cae2c4ab  CERN_Linux.kicad_dbl
 bd20789409488d506a3ed663f07f1976  CERN_Windows.kicad_dbl
 652ff4ea08282416f87bdec4b9833205  sym-lib-table
