@@ -1,4 +1,4 @@
-5e597c8176d785a1368d972543dbcb1d  SchLib/Analog & Interface.kicad_sym
+d27903227f3725a54f28211e742592a5  SchLib/Analog & Interface.kicad_sym
 32a831914e6214d27a35ed1f58eaa048  SchLib/Batteries.kicad_sym
 2aaf88a382510631fc28291aebed5021  SchLib/Bonding.kicad_sym
 2d9d3f7541a2f9dd85e549d32b9bb3ee  SchLib/Capacitors.kicad_sym
@@ -3196,6 +3196,7 @@ c9c7f13699930ab6f63b89c8c2f9a31b  PcbLib/ICs And Semiconductors SMD.pretty/QFP65
 9b79888e0dbdbfb2550b113d41f0cdc2  PcbLib/ICs And Semiconductors SMD.pretty/QFP65P1600X2200X160-100N.kicad_mod
 51e9f3833dfca0527edede2efdf194a5  PcbLib/ICs And Semiconductors SMD.pretty/QFP65P1680X2280X305-100N.kicad_mod
 b31c331d3a73f53b74361ab48749aaf8  PcbLib/ICs And Semiconductors SMD.pretty/QFP65P1720X2320X340-100N.kicad_mod
+158ea207636418dd8cf529d08be611d7  PcbLib/ICs And Semiconductors SMD.pretty/ST_LGA-22.kicad_mod
 e69f04259ccfbe6fc21d9e8c540245e8  PcbLib/ICs And Semiconductors SMD.pretty/QFP65P1790X2390X341-100N.kicad_mod
 1d69c42a2de255cc439e3e3072f6f1e7  PcbLib/ICs And Semiconductors SMD.pretty/QFP65P3000X3000X160-160N.kicad_mod
 b7337e5d5eef66796fe9708db3af9e54  PcbLib/ICs And Semiconductors SMD.pretty/QFP65P3120X3120X410-160N.kicad_mod
@@ -3374,7 +3375,7 @@ a9b37171d786942f1c2a505e707ecd3a  PcbLib/ICs And Semiconductors SMD.pretty/SON12
 aeff958c84d3b07abedf3587d248d50d  PcbLib/ICs And Semiconductors SMD.pretty/SON127P800X600X100-9N-R515X480.kicad_mod
 e6074e9ad5747d4da982ad184bec0e03  PcbLib/ICs And Semiconductors SMD.pretty/SON127P800X600X80-9N-R345X435.kicad_mod
 ac68f1402aea4d066e89f16f33cfef45  PcbLib/ICs And Semiconductors SMD.pretty/SON127P800X600X80-9N-R350X410.kicad_mod
-5c3959886f638c41c3089280fcc44110  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-21N-S295.kicad_mod
+2ec2b7565de555282413b52c61f49672  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-21N-R305X425.kicad_mod
 ceb1e202ef83e89db7797535cd1f8dd4  PcbLib/ICs And Semiconductors SMD.pretty/SON127P800X600X80-9N-R475X490.kicad_mod
 bd39c547475d468c06e6f6cc12f7234f  PcbLib/ICs And Semiconductors SMD.pretty/SON127P800X600X80-9N-R480X470.kicad_mod
 e0e82f921d45f80d64db7cf8a9266680  PcbLib/ICs And Semiconductors SMD.pretty/SON160P720X660X95-7N-R365X535.kicad_mod
@@ -3478,6 +3479,7 @@ c589ad6a9179c761cc877490a976fa4f  PcbLib/ICs And Semiconductors SMD.pretty/SOP50
 8a3901a9497ba52f34dffb4ac1876513  PcbLib/ICs And Semiconductors SMD.pretty/SOP50P640X110-38N.kicad_mod
 ab2eb1a647924633e6c35560ee29223f  PcbLib/ICs And Semiconductors SMD.pretty/SOP50P640X120-38N.kicad_mod
 080783e75b9ee547adf954ee349068a3  PcbLib/ICs And Semiconductors SMD.pretty/SOP50P640X120-39N-R275X475.kicad_mod
+ba90055e8d6dc74b91faf9546bcd0f37  PcbLib/ICs And Semiconductors SMD.pretty/SOP50P780X200-48N.kicad_mod
 bd35c026a17929aba5cb77abcbd58a26  PcbLib/ICs And Semiconductors SMD.pretty/SOP50P810X110-48N.kicad_mod
 9a9d78513e178c1c008a9cc5c456a017  PcbLib/ICs And Semiconductors SMD.pretty/SOP50P810X120-48N.kicad_mod
 3ce91d49f29e91a14b7ff3003e58c38b  PcbLib/ICs And Semiconductors SMD.pretty/SOP50P810X120-56N.kicad_mod
@@ -3538,7 +3540,8 @@ c949e5c243a80cbb73c924f1b9b0dbbf  PcbLib/ICs And Semiconductors SMD.pretty/SOP65
 dc0510ff76883e6eff7d59c70899634b  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-21N-R240X340.kicad_mod
 4489bdeaddd4a4206d0ef85de1509424  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-21N-R274X386.kicad_mod
 30dff3eb16d455238229cbf46e24823d  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-21N-R274X495.kicad_mod
-2ec2b7565de555282413b52c61f49672  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-21N-R305X425.kicad_mod
+5e95a04569a3705bdc535aa4425e94f1  PcbLib/ICs And Semiconductors SMD.pretty/ST_LGA-14L.kicad_mod
+5c3959886f638c41c3089280fcc44110  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-21N-S295.kicad_mod
 c668cfeb24cde883f5d469c34f0a7b34  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-24N.kicad_mod
 5c62e187b1016eb8867acd3a45ef6e5c  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-25N-R240X448.kicad_mod
 0d9c8d941992fa4b9468799db3f0fa2d  PcbLib/ICs And Semiconductors SMD.pretty/SOP65P640X120-25N-R325X502.kicad_mod
@@ -3637,8 +3640,6 @@ b425df9a1c4eeecf28c9c66dbbd9c233  PcbLib/ICs And Semiconductors SMD.pretty/SOTFL
 5c01c7666c1100bae6a43f08501058cf  PcbLib/ICs And Semiconductors SMD.pretty/SOTFL65P190X110-8N.kicad_mod
 1382255e8cfaaeedcbe57f5e1ba97d77  PcbLib/ICs And Semiconductors SMD.pretty/SOTFL65P210X85-6N.kicad_mod
 17abccec3fb09064b6ce4b59f4d27247  PcbLib/ICs And Semiconductors SMD.pretty/SPECTRUM_CCJ04423.kicad_mod
-5e95a04569a3705bdc535aa4425e94f1  PcbLib/ICs And Semiconductors SMD.pretty/ST_LGA-14L.kicad_mod
-158ea207636418dd8cf529d08be611d7  PcbLib/ICs And Semiconductors SMD.pretty/ST_LGA-22.kicad_mod
 1450da1fd5ade8e3d7180bf136b5cc4c  PcbLib/ICs And Semiconductors SMD.pretty/ST_POWERFLAT 5X6 ASYMMETRICAL.kicad_mod
 78f71fdeec2d3568fcd48ffebc4f00d1  PcbLib/ICs And Semiconductors SMD.pretty/ST_POWERFLAT_5X6.kicad_mod
 7306c88402f1d86ff7effcad6e740f4c  PcbLib/ICs And Semiconductors SMD.pretty/ST_POWERSO-20 SLUG-UP.kicad_mod
@@ -9278,7 +9279,7 @@ ffc6e96fd926131735d81fb4db9ff53a  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_194217
 2a3ce7bc6ff33dcf21735841deb4f4c1  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_1942940000.kicad_mod
 ae0b3ec46821ae202bd1cc47dea439e8  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472090000.kicad_mod
 9c9edda1c24da99f8da50e54df4c87af  PcbLib/WEIDMULLER THD.pretty/WEIDMULLER_2472100000.kicad_mod
-897194a4036b62c94aa3df29030aa7e5  CERN.sqlite
+8bb18495833d196fc969eff0a8e53d86  CERN.sqlite
 157cdc014a743f8754ceae70cae2c4ab  CERN_Linux.kicad_dbl
 bd20789409488d506a3ed663f07f1976  CERN_Windows.kicad_dbl
 652ff4ea08282416f87bdec4b9833205  sym-lib-table
