@@ -1,3 +1,6 @@
+# This is a copy from the original library as a backup: 
+https://gitlab.com/ohwr/cern-kicad-libs 
+
 # CERN KiCad Libraries
 
 ## About
